@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Nights at JS 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="hud">
+            <div id="clock">12 AM</div>
+            <div id="power-container">POWER: <span id="power">100</span>%</div>
+        </div>
+
+        <div id="office" class="room">
+            <div id="office-visuals"></div>
+            <div id="mask-overlay"></div>
+        </div>
+
+        <div id="monitor">
+            <div id="camera-display">
+                <div id="cam-label">CAM 01</div>
+                <div id="static-effect"></div>
+            </div>
+            <div id="camera-grid">
+                <script>
+                    for(let i=1; i<=12; i++) {
+                        document.write(`<button class="cam-btn" id="btn-cam${i}" onclick="changeCamera(${i})">CAM ${i}</button>`);
+                    }
+                </script>
+                <button id="wind-button">WIND MUSIC BOX</button>
+            </div>
+        </div>
+
+        <div id="ui-controls">
+            <div class="control-zone" id="mask-trigger">MASK (SPACE)</div>
+            <div class="control-zone" id="monitor-trigger">MONITOR (E)</div>
+            <div class="control-zone" id="light-trigger">LIGHT (CTRL)</div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
